@@ -1,0 +1,11 @@
+[project]
+name = "plaid-workspace"
+version = "0.1.0"
+description = "Local Plaid personal finance scripts and MCP tooling"
+requires-python = ">=3.12"
+dependencies = [
+    "gspread>=6.2.1",
+    "plaid-mcp @ git+https://github.com/t-rhex/plaid-mcp.git",
+    "plaid-python>=36.0.0,<48.0.0",
+    "python-dotenv>=1.0",
+]

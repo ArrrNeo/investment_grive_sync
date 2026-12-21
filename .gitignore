@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+*.db-shm
+*.db-wal
+*.log
+google-creds.json
+plaid_mcp_setup_summary.md
+
+
